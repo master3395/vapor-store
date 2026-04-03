@@ -33,7 +33,7 @@
   "author": "Sushy",
   "license": "GNU GPLv3",
   "devDependencies": {
-    "electron": "^8.3.0",
+    "electron": "^41.1.1",
     "electron-builder": "^22.6.0"
   },
   "dependencies": {
